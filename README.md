@@ -1,4 +1,4 @@
-# 5-Stage Current-Starved Ring VCO in 90 nm CMOS
+# Design and Analysis of a 1 GHz Current-Starved Ring VCO in 90 nm CMOS
 
 A voltage-controlled oscillator (VCO) makes a clock whose frequency is set by a control voltage. It is one of the main blocks of a PLL, the circuit that generates clocks inside a chip.
 
