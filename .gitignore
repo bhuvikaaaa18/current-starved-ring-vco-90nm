@@ -1,0 +1,15 @@
+# Cadence lock, run and database files
+*.cdslck
+*.log
+*.raw/
+psf/
+.cadence/
+# PDK and model files must not be published
+gpdk*/
+gpdk*.scs
+*.lib.defs
+# Layout database, kept on the PC only
+*.gds
+# Private working files
+img/raw/
+layout_plan.txt

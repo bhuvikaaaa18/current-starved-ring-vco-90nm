@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+<title>VCO frequency against control voltage</title>
+<rect width="760" height="420" fill="#ffffff"/>
+<text x="80" y="28" font-size="18" font-weight="600" fill="#191919">Frequency against control voltage</text>
+<text x="80" y="48" fill="#666666">Typical corner, 1.2 V, 27 °C</text>
+<line x1="80" y1="350.0" x2="580" y2="350.0" stroke="#c2c2c2"/><text x="70" y="355.0" text-anchor="end" fill="#666666">0</text>
+<line x1="80" y1="270.0" x2="580" y2="270.0" stroke="#e7e7e7"/><text x="70" y="275.0" text-anchor="end" fill="#666666">1</text>
+<line x1="80" y1="190.0" x2="580" y2="190.0" stroke="#e7e7e7"/><text x="70" y="195.0" text-anchor="end" fill="#666666">2</text>
+<line x1="80" y1="110.0" x2="580" y2="110.0" stroke="#e7e7e7"/><text x="70" y="115.0" text-anchor="end" fill="#666666">3</text>
+<text x="80.0" y="372" text-anchor="middle" fill="#666666">0.4</text>
+<text x="180.0" y="372" text-anchor="middle" fill="#666666">0.5</text>
+<text x="280.0" y="372" text-anchor="middle" fill="#666666">0.6</text>
+<text x="380.0" y="372" text-anchor="middle" fill="#666666">0.7</text>
+<text x="480.0" y="372" text-anchor="middle" fill="#666666">0.8</text>
+<text x="580.0" y="372" text-anchor="middle" fill="#666666">0.9</text>
+<text x="330" y="400" text-anchor="middle" fill="#666666">vctrl (V)</text>
+<text x="28" y="210" text-anchor="middle" fill="#666666" transform="rotate(-90 28 210)">Frequency (GHz)</text>
+<polyline fill="none" stroke="#257de0" stroke-width="2" points="80.0,313.2 130.0,294.2 180.0,272.2 230.0,247.8 280.0,222.3 330.0,196.8 380.0,172.5 430.0,150.6 480.0,131.9 530.0,116.6 580.0,104.1"/>
+<circle cx="80.0" cy="313.2" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Before layout: 0.40 V, 0.460 GHz</title></circle>
+<circle cx="130.0" cy="294.2" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Before layout: 0.45 V, 0.697 GHz</title></circle>
+<circle cx="180.0" cy="272.2" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Before layout: 0.50 V, 0.973 GHz</title></circle>
+<circle cx="230.0" cy="247.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Before layout: 0.55 V, 1.277 GHz</title></circle>
+<circle cx="280.0" cy="222.3" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Before layout: 0.60 V, 1.596 GHz</title></circle>
+<circle cx="330.0" cy="196.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Before layout: 0.65 V, 1.915 GHz</title></circle>
+<circle cx="380.0" cy="172.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Before layout: 0.70 V, 2.219 GHz</title></circle>
+<circle cx="430.0" cy="150.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Before layout: 0.75 V, 2.492 GHz</title></circle>
+<circle cx="480.0" cy="131.9" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Before layout: 0.80 V, 2.726 GHz</title></circle>
+<circle cx="530.0" cy="116.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Before layout: 0.85 V, 2.918 GHz</title></circle>
+<circle cx="580.0" cy="104.1" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>Before layout: 0.90 V, 3.074 GHz</title></circle>
+<text x="594.0" y="109.1" fill="#191919">Before layout, 3.07 GHz</text>
+<polyline fill="none" stroke="#f47230" stroke-width="2" points="80.0,318.1 130.0,302.0 180.0,283.4 230.0,263.0 280.0,241.8 330.0,220.5 380.0,200.2 430.0,181.8 480.0,166.2 530.0,153.4 580.0,143.0"/>
+<circle cx="80.0" cy="318.1" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>After layout: 0.40 V, 0.399 GHz</title></circle>
+<circle cx="130.0" cy="302.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>After layout: 0.45 V, 0.600 GHz</title></circle>
+<circle cx="180.0" cy="283.4" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>After layout: 0.50 V, 0.832 GHz</title></circle>
+<circle cx="230.0" cy="263.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>After layout: 0.55 V, 1.087 GHz</title></circle>
+<circle cx="280.0" cy="241.8" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>After layout: 0.60 V, 1.352 GHz</title></circle>
+<circle cx="330.0" cy="220.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>After layout: 0.65 V, 1.619 GHz</title></circle>
+<circle cx="380.0" cy="200.2" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>After layout: 0.70 V, 1.872 GHz</title></circle>
+<circle cx="430.0" cy="181.8" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>After layout: 0.75 V, 2.102 GHz</title></circle>
+<circle cx="480.0" cy="166.2" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>After layout: 0.80 V, 2.298 GHz</title></circle>
+<circle cx="530.0" cy="153.4" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>After layout: 0.85 V, 2.458 GHz</title></circle>
+<circle cx="580.0" cy="143.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>After layout: 0.90 V, 2.588 GHz</title></circle>
+<text x="594.0" y="148.0" fill="#191919">After layout, 2.59 GHz</text>
+</svg>

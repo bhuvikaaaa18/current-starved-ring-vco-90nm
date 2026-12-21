@@ -1,0 +1,95 @@
+// Generated for: spectre
+// Generated on: Dec 21 00:33:57 2026
+// Design library name: vco
+// Design cell name: vco_tb
+// Design view name: schematic
+simulator lang=spectre
+global 0
+parameters vctrl=0.504 vdd=1.2
+include "gpdk090.scs" section=NN
+
+// Library name: vco
+// Cell name: vco
+// View name: schematic
+subckt vco vctrl vdd vout vss
+    NM10 (net13 vctrl vss vss) gpdk090_nmos1v w=(1u) l=200n as=280f \
+        ad=280f ps=2.56u pd=2.56u m=(1)*(1) simM=(1)*(1)
+    NM9 (net41 vctrl vss vss) gpdk090_nmos1v w=(1u) l=200n as=280f ad=280f \
+        ps=2.56u pd=2.56u m=(1)*(1) simM=(1)*(1)
+    NM8 (net33 vctrl vss vss) gpdk090_nmos1v w=(1u) l=200n as=280f ad=280f \
+        ps=2.56u pd=2.56u m=(1)*(1) simM=(1)*(1)
+    NM7 (net32 vctrl vss vss) gpdk090_nmos1v w=(1u) l=200n as=280f ad=280f \
+        ps=2.56u pd=2.56u m=(1)*(1) simM=(1)*(1)
+    NM6 (net44 vctrl vss vss) gpdk090_nmos1v w=(1u) l=200n as=280f ad=280f \
+        ps=2.56u pd=2.56u m=(1)*(1) simM=(1)*(1)
+    NM5 (net37 vctrl vss vss) gpdk090_nmos1v w=(1u) l=200n as=280f ad=280f \
+        ps=2.56u pd=2.56u m=(1)*(1) simM=(1)*(1)
+    NM4 (vout n4 net41 vss) gpdk090_nmos1v w=(1u) l=100n as=280f ad=280f \
+        ps=2.56u pd=2.56u m=(1)*(1) simM=(1)*(1)
+    NM3 (n4 n3 net33 vss) gpdk090_nmos1v w=(1u) l=100n as=280f ad=280f \
+        ps=2.56u pd=2.56u m=(1)*(1) simM=(1)*(1)
+    NM2 (n3 n2 net32 vss) gpdk090_nmos1v w=(1u) l=100n as=280f ad=280f \
+        ps=2.56u pd=2.56u m=(1)*(1) simM=(1)*(1)
+    NM1 (n2 n1 net44 vss) gpdk090_nmos1v w=(1u) l=100n as=280f ad=280f \
+        ps=2.56u pd=2.56u m=(1)*(1) simM=(1)*(1)
+    NM0 (n1 vout net37 vss) gpdk090_nmos1v w=(1u) l=100n as=280f ad=280f \
+        ps=2.56u pd=2.56u m=(1)*(1) simM=(1)*(1)
+    PM10 (net13 net13 vdd vdd) gpdk090_pmos1v w=(2u) l=200n as=560f \
+        ad=560f ps=4.56u pd=4.56u m=(1)*(1) simM=(1)*(1)
+    PM9 (net43 net13 vdd vdd) gpdk090_pmos1v w=(2u) l=200n as=560f ad=560f \
+        ps=4.56u pd=4.56u m=(1)*(1) simM=(1)*(1)
+    PM8 (net34 net13 vdd vdd) gpdk090_pmos1v w=(2u) l=200n as=560f ad=560f \
+        ps=4.56u pd=4.56u m=(1)*(1) simM=(1)*(1)
+    PM7 (net35 net13 vdd vdd) gpdk090_pmos1v w=(2u) l=200n as=560f ad=560f \
+        ps=4.56u pd=4.56u m=(1)*(1) simM=(1)*(1)
+    PM6 (net45 net13 vdd vdd) gpdk090_pmos1v w=(2u) l=200n as=560f ad=560f \
+        ps=4.56u pd=4.56u m=(1)*(1) simM=(1)*(1)
+    PM5 (net47 net13 vdd vdd) gpdk090_pmos1v w=(2u) l=200n as=560f ad=560f \
+        ps=4.56u pd=4.56u m=(1)*(1) simM=(1)*(1)
+    PM4 (vout n4 net43 vdd) gpdk090_pmos1v w=(2u) l=100n as=560f ad=560f \
+        ps=4.56u pd=4.56u m=(1)*(1) simM=(1)*(1)
+    PM3 (n4 n3 net34 vdd) gpdk090_pmos1v w=(2u) l=100n as=560f ad=560f \
+        ps=4.56u pd=4.56u m=(1)*(1) simM=(1)*(1)
+    PM2 (n3 n2 net35 vdd) gpdk090_pmos1v w=(2u) l=100n as=560f ad=560f \
+        ps=4.56u pd=4.56u m=(1)*(1) simM=(1)*(1)
+    PM1 (n2 n1 net45 vdd) gpdk090_pmos1v w=(2u) l=100n as=560f ad=560f \
+        ps=4.56u pd=4.56u m=(1)*(1) simM=(1)*(1)
+    PM0 (n1 vout net47 vdd) gpdk090_pmos1v w=(2u) l=100n as=560f ad=560f \
+        ps=4.56u pd=4.56u m=(1)*(1) simM=(1)*(1)
+ends vco
+// End of subcircuit definition.
+
+// Library name: vco
+// Cell name: vco_tb
+// View name: schematic
+I0 (vctrl vdd vout 0) vco
+V1 (vctrl 0) vsource dc=vctrl type=dc
+V0 (vdd 0) vsource dc=vdd type=dc
+ic vout=0 
+simulatorOptions options reltol=1e-3 vabstol=1e-6 iabstol=1e-12 temp=27 \
+    tnom=27 scalem=1.0 scale=1.0 gmin=1e-12 rforce=1 maxnotes=5 maxwarns=5 \
+    digits=5 cols=80 pivrel=1e-3 sensfile="../psf/sens.output" \
+    checklimitdest=psf 
+mc1 montecarlo numruns=200 seed=12345 variations=mismatch \
+    sampling=standard donominal=yes scalarfile="../monteCarlo/mcdata" \
+    paramfile="../monteCarlo/mcparam" savemismatchparams=yes \
+    mismatchparamfile="../monteCarlo/mismatchparam" \
+    mismatchscalarfile="../monteCarlo/mismatchdata" \
+    dumpdependency=mismatch \
+    dependencymapfile="../monteCarlo/mismatchdependency" wfseparation=yes {
+tran tran stop=60n errpreset=conservative write="spectre.ic" \
+    writefinal="spectre.fc" annotate=status maxiters=5 
+finalTimeOP info what=oppoint where=rawfile
+modelParameter info what=models where=rawfile
+element info what=inst where=rawfile
+outputParameter info what=output where=rawfile
+designParamVals info what=parameters where=rawfile
+primitives info what=primitives where=rawfile
+subckts info what=subckts  where=rawfile
+export power=oceanEval("(- (VAR(\"vdd\") * average(clip(IT(\"/V0/PLUS\") \
+    2e-08 6e-08))))")
+export frequency=oceanEval("frequency(clip(VT(\"/vout\") 2e-08 6e-08))")
+}
+mcOptions options genmcdep=yes
+save vout V0:p 
+saveOptions options save=selected currents=selected
